@@ -1,70 +1,70 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=180&section=header&text=Vinoth%20Kumar%20V&fontSize=45" width="100%" alt="Vinoth Kumar V"/>
+# Hi, I'm Vinoth Kumar 👋
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&center=true&vCenter=true&width=600&lines=MCA+Student+at+Bharathiar+University;Web+and+Android+Developer;Exploring+AI%2FML+and+Azure;Open+to+Internships" alt="MCA student, web and Android developer, open to internships"/>
+**MCA Student · Web and Android Developer · AI/ML Explorer ⚡**
+
+<br>
+
+<a href="https://www.linkedin.com/in/your-profile"><img src="https://img.shields.io/badge/LinkedIn-your--profile-0A66C2?style=for-the-badge&labelColor=555555" alt="LinkedIn"/></a>
+<a href="https://github.com/YOUR_USERNAME"><img src="https://img.shields.io/badge/GitHub-YOUR__USERNAME-000000?style=for-the-badge&logo=github&labelColor=555555" alt="GitHub"/></a>
+<a href="mailto:your-email@example.com"><img src="https://img.shields.io/badge/Email-GET_IN_TOUCH-EA4335?style=for-the-badge&logo=gmail&logoColor=white&labelColor=555555" alt="Email"/></a>
 
 </div>
 
-I'm passionate about technology and enjoy solving problems through web, mobile and AI-based projects.
+---
 
-## 🛠️ Skills and Tools
+## 🧑‍💻 About Me
 
-<p align="center">
-<img src="https://skillicons.dev/icons?i=python,ts,react,nextjs,nodejs,express,postgres,prisma,docker,git,github,linux,azure,androidstudio&perline=7" alt="Python, TypeScript, React, Next.js, Node.js, Express, PostgreSQL, Prisma, Docker, Git, GitHub, Linux, Azure, Android Studio"/>
-</p>
+I'm pursuing my **Master of Computer Applications** at Bharathiar University, Coimbatore (2025–2027). I enjoy building web, mobile and AI-based solutions to real problems, and I'm looking for internship opportunities.
 
-**Core concepts:** OOP, DSA, Software Engineering. **Currently learning:** Linux and Azure.
+- 🏆 Won **2nd Prize** at the PG Inter-Departmental Idea Hackathon (2026)
+- 🛰️ Represented Bharathiar University in a **Smart India Hackathon** team (2026)
+- 🧪 Previously an **IoT Intern at Techvolt Softwares** (May–June 2024)
+- 🎓 Completed a **web development summer course** at Don Bosco Media Academy (React, Node.js)
+- 📜 Certified in **The Joy of Computing Using Python**
+- 🌱 Currently learning **Linux** and **Microsoft Azure**
 
-<details>
-<summary><b>🚀 Featured Project: NGO Connect</b> (click to open)</summary>
-<br>
+---
 
-A full-stack platform that connects verified NGOs, community members, donors and administrators.
+## 🛠️ Tech Stack
 
-- NGO directory with map-based search
-- Community forums, help board, direct messaging and program feeds
-- Admin panel for NGO verification, user management and moderation
-- JWT authentication with Super Admin, NGO and Standard User roles
+**Languages**
 
-**Built with:** Next.js 14, Express.js, TypeScript, PostgreSQL, Prisma, Docker Compose
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 
-</details>
+**Frontend**
 
-<details>
-<summary><b>🏆 Achievements and Hackathons</b> (click to open)</summary>
-<br>
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB) ![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
 
-- **2nd Prize,** PG Inter-Departmental Idea Hackathon, Bharathiar University (Oct 2026), on eco-friendly e-waste recycling
-- **Smart India Hackathon (Oct 2026):** represented Bharathiar University in a team that built an AI-based cyclone prediction solution using multi-source data
-- **KGISL Hackathon, Coimbatore (Mar 2026):** designed an AI/ML-powered healthcare web app for rural communities
+**Backend**
 
-</details>
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white) ![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white) ![REST APIs](https://img.shields.io/badge/REST%20APIs-02569B?style=for-the-badge) ![JWT](https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white)
 
-<details>
-<summary><b>💼 Experience and Training</b> (click to open)</summary>
-<br>
+**Database**
 
-- **IoT Intern,** Techvolt Softwares Pvt. Ltd. (May–June 2024)
-- **Web Development Summer Course,** Don Bosco Media Academy, Trichy (May–July 2026)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white) ![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white)
 
-</details>
+**Mobile**
 
-<details>
-<summary><b>📜 Certification</b> (click to open)</summary>
-<br>
+![Android](https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white)
 
-- The Joy of Computing Using Python (Jan–Apr 2026)
+**Cloud and Tools**
 
-</details>
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white) ![Linux (learning)](https://img.shields.io/badge/Linux%20%28learning%29-FCC624?style=for-the-badge&logo=linux&logoColor=black) ![Azure (learning)](https://img.shields.io/badge/Azure%20%28learning%29-0078D4?style=for-the-badge)
 
-## 🔥 GitHub Streak
+---
 
-<p align="center"><img src="https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=tokyonight" alt="GitHub streak"/></p>
+## 🚀 Projects
 
-## 📫 Connect with Me
+| Project | What it does | Stack |
+| --- | --- | --- |
+| 🤝 **NGO Connect** | Connects verified NGOs, community members and donors, with map search, forums, messaging and an admin panel. | Next.js · Express.js · TypeScript · PostgreSQL · Prisma |
 
-<p align="center">
-<a href="mailto:vinothkumar2004v@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-<a href="https://www.linkedin.com/in/vinoth-kumar-v-36b2b7276?utm_source=share_via&utm_content=profile&utm_medium=member_android"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn"/></a>
-</p>
+## 💡 Hackathon Work
+
+| Project | What it does | Event |
+| --- | --- | --- |
+| 🌀 **Cyclone Prediction** | AI-based solution that predicts cyclones using multi-source data. | Smart India Hackathon, Oct 2026 |
+| 🩺 **Rural Smart Healthcare** | Design for an AI/ML web app focused on accessibility and early detection of health issues. | KGISL Hackathon, Mar 2026 |
+| ♻️ **E-waste Recycling** | Idea for recycling e-waste in an environment-friendly way. | Idea Hackathon, Oct 2026 · 2nd Prize |
