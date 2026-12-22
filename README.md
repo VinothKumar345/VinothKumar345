@@ -7,7 +7,7 @@
 <br>
 
 <a href="https://www.linkedin.com/in/vinoth-kumar-v-36b2b7276?utm_source=share_via&utm_content=profile&utm_medium=member_android"><img src="https://img.shields.io/badge/LinkedIn-your--profile-0A66C2?style=for-the-badge&labelColor=555555" alt="LinkedIn"/></a>
-<a href="https://github.com/VinothKumar345"><img src="https://img.shields.io/badge/GitHub?style=for-the-badge&logo=github&labelColor=555555" alt="GitHub"/></a>
+<a href="https://github.com/VinothKumar345"><img src="https://img.shields.io/badge/GitHub-YOUR__USERNAME-000000?style=for-the-badge&logo=github&labelColor=555555" alt="GitHub"/></a>
 <a href="mailto:vinothkumar2004v@gmail.com"><img src="https://img.shields.io/badge/Email-GET_IN_TOUCH-EA4335?style=for-the-badge&logo=gmail&logoColor=white&labelColor=555555" alt="Email"/></a>
 
 </div>
